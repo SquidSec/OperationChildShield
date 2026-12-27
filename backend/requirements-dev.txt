@@ -1,14 +1,14 @@
 pytest==9.2.0
 pytest-asyncio==1.5.0
-httpx==0.28.1
+httpx==0.29.0
 pip-audit==2.10.1
 bandit==1.9.4
 pytest-cov==7.1.0
 # Parallel test execution: 36s -> 13s locally, more on loaded CI runners.
-pytest-xdist==3.8.0
+pytest-xdist==3.9.0
 pre-commit==4.7.0
 # Reference implementation used to cross-check app/qr.py in tests.
-qrcode==8.2
+qrcode==8.3.1
 # The QR round-trip test (tests/test_qr.py) uses OpenCV when present but is
 # skipped otherwise. It is deliberately NOT a dependency: the wheel is ~61 MB
 # and dominated CI install time for one assertion.
